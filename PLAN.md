@@ -124,7 +124,8 @@ Her pazar şunu yap: Bu repodaki `PROGRESS.md` dosyasına haftanın notlarını 
 PLAN.md            ← bu dosya
 PROGRESS.md        ← haftalık ilerleme günlüğü
 .claude/agents/    ← awesome-claude-code-subagents'tan seçilmiş uzman ajanlar
-projects/          ← Demo Cihaz ve diğer gömülü projeler (eklenecek)
+curriculum/        ← aylık ders planları (ay-01.md hazır)
+projects/          ← gömülü projeler (01-bare-metal-uart hazır; Demo Cihaz eklenecek)
 content/           ← Türkçe blog/LinkedIn yazı taslakları (eklenecek)
 tools/             ← açık kaynak SBOM / CRA ön kontrol aracı (eklenecek)
 ```
